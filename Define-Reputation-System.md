@@ -1,0 +1,1 @@
+All reputations can be defined in their target ActiveRecord models like this:
