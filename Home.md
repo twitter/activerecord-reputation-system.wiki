@@ -1,0 +1,1 @@
+Welcome to the activerecord-reputation-system wiki!
