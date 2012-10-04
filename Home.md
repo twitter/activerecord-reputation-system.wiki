@@ -13,3 +13,7 @@ Advanced Topics:
 * [Scope Reputations](https://github.com/twitter/activerecord-reputation-system/wiki/Scope-Reputations)
 * [Asynchronously Process Evaluations](https://github.com/twitter/activerecord-reputation-system/wiki/Activate-or-Deactivate-Reputations)
 * [Reflect Past Data](https://github.com/twitter/activerecord-reputation-system/wiki/Reflect-Past-Data)
+
+Contribute:
+
+* [Run Tests](https://github.com/twitter/activerecord-reputation-system/wiki/Run-Tests)
