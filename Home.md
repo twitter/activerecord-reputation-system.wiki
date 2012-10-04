@@ -1,1 +1,1 @@
-Welcome to the activerecord-reputation-system wiki!
+The ActiveRecord Reputation System Wiki contains the detail API documentation.
