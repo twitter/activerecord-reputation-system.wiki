@@ -1,3 +1,5 @@
+## ActiveRecord Reputation System Wiki
+
 API documentation:
 
 * [Define Reputation System](https://github.com/twitter/activerecord-reputation-system/wiki/Define-Reputation-System)
