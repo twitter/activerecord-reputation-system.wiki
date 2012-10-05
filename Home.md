@@ -5,7 +5,6 @@ API documentation:
 * [Define Reputation System](https://github.com/twitter/activerecord-reputation-system/wiki/Define-Reputation-System)
 * [Evaluate Models](https://github.com/twitter/activerecord-reputation-system/wiki/Evaluate-Models)
 * [Get Reputation Value](https://github.com/twitter/activerecord-reputation-system/wiki/Get-Reputation-Value)
-* [Query with Reputation](https://github.com/twitter/activerecord-reputation-system/wiki/Query-with-Reputation)
 * [Find with Reputation](https://github.com/twitter/activerecord-reputation-system/wiki/Find-with-Reputation)
 * [Get Evaluators or Evaluated Records](https://github.com/twitter/activerecord-reputation-system/wiki/Get-Evaluators-or-Evaluated-Records)
 * [Activate or Deactivate Reputations](https://github.com/twitter/activerecord-reputation-system/wiki/Activate-or-Deactivate-Reputations)
