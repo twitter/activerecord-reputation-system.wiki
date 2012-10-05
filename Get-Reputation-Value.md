@@ -1,14 +1,27 @@
-Returns the value of the reputation with the given name.
+## Reputation Value
 
-`reptuation_for(reputation_name)`
+You can get a reputation value by:
 
-Returns the normalized reputation value of the reputation with the given name.
+```ruby
+reptuation_for(reputation_name)
+```
+
+## Normalized Reputation Value
+
+You can get a normalized reputation value of by:
+
+```ruby
+normalized_reptuation_for(reputation_name)
+```
+
 The normalization is computed using the following equation (assuming linear distribution):
 * normalized_value = (x - min) / (max - min) if max - min&nbsp;﻿is not 0
 * normalized_value = 1 if max - min is 0
 
-`normalized_reptuation_for(reputation_name)`
+## Reputation Rank
 
-Returns the rank of the reputation among models with the reputation with the given name.
+You can get a rank of the reputation among models by:
 
-`rank_for(reputation_name)`
+```ruby
+rank_for(reputation_name)
+```
