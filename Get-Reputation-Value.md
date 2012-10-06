@@ -3,7 +3,7 @@
 You can get a reputation value by:
 
 ```ruby
-reptuation_for(reputation_name)
+reputation_for(reputation_name)
 ```
 
 ## Normalized Reputation Value
@@ -11,7 +11,7 @@ reptuation_for(reputation_name)
 You can get a normalized reputation value of by:
 
 ```ruby
-normalized_reptuation_for(reputation_name)
+normalized_reputation_for(reputation_name)
 ```
 
 The normalization is computed using the following equation (assuming linear distribution):
