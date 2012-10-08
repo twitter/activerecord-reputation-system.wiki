@@ -11,7 +11,7 @@ API documentation:
 
 Case Study:
 
-* [Hacker News Like a Reputation System](https://github.com/twitter/activerecord-reputation-system/wiki/Hacker-News-Like-a-Reputation-System)
+* [Build Hacker News Like Reputation System](https://github.com/twitter/activerecord-reputation-system/wiki/Build-Hacker-News-Like-Reputation-System)
 
 Advanced Topics:
 
