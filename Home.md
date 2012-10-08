@@ -9,6 +9,10 @@ API documentation:
 * [Get Evaluators or Evaluated Records](https://github.com/twitter/activerecord-reputation-system/wiki/Get-Evaluators-or-Evaluated-Records)
 * [Activate or Deactivate Reputations](https://github.com/twitter/activerecord-reputation-system/wiki/Activate-or-Deactivate-Reputations)
 
+Case Study:
+
+* [Hacker News Like a Reputation System](https://github.com/twitter/activerecord-reputation-system/wiki/Hacker-News-Like-a-Reputation-System)
+
 Advanced Topics:
 
 * [Reputation System Associations](https://github.com/twitter/activerecord-reputation-system/wiki/Reputation-System-Associations)
