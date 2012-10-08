@@ -46,10 +46,12 @@ Now you can give points to posts and comments as follow:
 For the top news page, you can order posts by points:
 
 ```ruby
-# In PostController:
 @posts = Post.find_with_reputation(:post_points, :all, { :order => 'post_points DESC' })
+```
 
-# In a view, you can do something like:
+In a view, you can do something like:
+
+```erb
 <% @posts.each do |post| %>
   <%= post.title %> has <%= post.post_points %> points.
 <% end %>
@@ -72,7 +74,7 @@ class User < ActiveRecord::Base
     :source => { :reputation => :post_points, :of => :posts }
 
   has_reputation :total_comment_points
-    :source => { :reputation => :comment_points, :of => comments }
+    :source => { :reputation => :comment_points, :of => :comments }
 end
 ```
 
