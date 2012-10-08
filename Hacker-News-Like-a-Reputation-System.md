@@ -1,4 +1,4 @@
-Let's define [Hacker News](http://news.ycombinator.com/news) like a Reputation System using ActiveRecord reputation gem.
+Let's define [Hacker News](http://news.ycombinator.com/news) like a Reputation System using ActiveRecord Reputation System gem.
 
 At Hacker News user can posts news and make comments about them. Let's define user, post and comment classes:
 
