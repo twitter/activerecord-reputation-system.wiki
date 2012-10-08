@@ -1,6 +1,6 @@
 Let's define [Hacker News](http://news.ycombinator.com/news) like a Reputation System using ActiveRecord Reputation System gem.
 
-At Hacker News user can posts news and make comments about them. Let's define user, post and comment classes:
+At Hacker News, user can post news and make comments about them. Let's define user, post and comment classes:
 
 ```ruby
 class User < ActiveRecord::Base
@@ -17,7 +17,7 @@ class Comment < ActiveRecord::Base
 end
 ```
 
-Users can give points to comments and points. Let's define reputation for points:
+Users can give points to comments and points. Let's define a reputation for posts and comments:
 
 ```ruby
 class Post < ActiveRecord::Base
@@ -40,13 +40,14 @@ Now you can give points to posts and comments as follow:
 
 ```ruby
 @post.add_evaluation(:post_points, 1, @user)
+@comment.add_evaluation(:comment_points, 1, @user)
 ```
 
 For the top news page, you can order posts by points:
 
 ```ruby
 # In PostController:
-@posts = Post.find_with_reputation(:post_points, :all, { :order => 'post_points' })
+@posts = Post.find_with_reputation(:post_points, :all, { :order => 'post_points DESC' })
 
 # In a view, you can do something like:
 <% @posts.each do |post| %>
@@ -101,13 +102,13 @@ Now you can access user karma as follow:
   @user.reputation_for(:karma)
 ```
 
-You might want to get all posts for which user gave a point. You can do this by:
+You might want to get all posts for which the user gave a point. You can do this by:
 
 ```ruby
 @evaluated_posts = Post.evaluated_by(:post_points, @user)
 ```
 
-Also you can get all users who gave a point for a post:
+Also, you can get all users who gave a point for a given post:
 
 ```ruby
 @post.evaluators_for(:post_points)
@@ -115,6 +116,6 @@ Also you can get all users who gave a point for a post:
 
 Now we have Hacker News like a Reputation System!
 
-As you can see, the relationship among reputations is defined in very readable way. You can easily understand how each reputations related to each other by just looking at the `has_reputation` relationship. Also all reputation value propagation is handled by gem which prevents you from writing a code related to the reputation system everywhere.
+As you can see, the relationship among reputations is defined in very readable way. You can easily understand how each reputations related to each other by just looking at the `has_reputation` definition in models. Also all reputation value propagations are handled by gem which prevents you from writing a code related to the reputation system in various places.
 
-For more infomation, please explore the [ActiveRecord Reputation System Wiki](https://github.com/twitter/activerecord-reputation-system/wiki).
+Ready to build your own reputation system? For more infomation, please explore the [ActiveRecord Reputation System Wiki](https://github.com/twitter/activerecord-reputation-system/wiki).
