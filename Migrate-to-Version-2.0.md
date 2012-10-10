@@ -12,3 +12,6 @@ You can simply remove `init_value` option from your reputation definition.
 * `RSEvaluation`, `RSReputation` and `RSReputationMessage` are renamed to `ReputationSystem::Evaluation`, `ReputationSystem::Reputation` and `ReputationSystem::ReputationMessage correspondingly.
 
 If you use these models directly in your application, you need to rename them accordingly.
+
+Also, you need to update your database data as follow:
+`UPDATE rs_reputation_messages SET sender_type = 'ReputationSystem::Evaluation' WHERE sender_type = 'RSEvaluation'`
