@@ -37,3 +37,13 @@ You can check if the target record has already been evaluated by a given source:
 ```ruby
 has_evaluation?(reputation_name, source)
 ```
+
+## Get evaluation value
+
+You can get evaluation value for the target record by a given source:
+
+```ruby
+evaluation_by(reputation_name, source)
+```
+
+It will return `nil` if the target record hasn't been evaluated by a given source.
