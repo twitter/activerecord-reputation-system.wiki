@@ -10,6 +10,12 @@ add_or_update_evaluation(reputation_name, evaluation_value, source)
 
 `add_evaluation` raises an exception if the source has already evaluated for the reputation. You can use `add_or_update_evaluation` to avoid this.
 
+## Add or delete an evaluation
+
+```ruby
+add_or_delete_reputation(reputation_name, evaluation_value, source)
+```
+
 ## Delete an evaluation
 
 ```ruby
