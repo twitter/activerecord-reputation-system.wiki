@@ -13,7 +13,7 @@ add_or_update_evaluation(reputation_name, evaluation_value, source)
 ## Add or delete an evaluation
 
 ```ruby
-add_or_delete_reputation(reputation_name, evaluation_value, source)
+add_or_delete_evaluation(reputation_name, evaluation_value, source)
 ```
 
 ## Delete an evaluation
