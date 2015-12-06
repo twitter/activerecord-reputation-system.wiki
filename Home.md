@@ -17,7 +17,7 @@ Advanced Topics:
 
 * [Reputation System Associations](https://github.com/twitter/activerecord-reputation-system/wiki/Reputation-System-Associations)
 * [Scope Reputations](https://github.com/twitter/activerecord-reputation-system/wiki/Scope-Reputations)
-* [Asynchronously Process Evaluations](https://github.com/twitter/activerecord-reputation-system/wiki/Activate-or-Deactivate-Reputations)
+* [Asynchronously Process Evaluations](https://github.com/twitter/activerecord-reputation-system/wiki/Asyncronously-Process-Evaluations)
 * [Reflect Past Data](https://github.com/twitter/activerecord-reputation-system/wiki/Reflect-Past-Data)
 * [Migrate to Version 2.0](https://github.com/twitter/activerecord-reputation-system/wiki/Migrate-to-Version-2.0)
 
